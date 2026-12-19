@@ -528,14 +528,14 @@ msgstr ""
 " langue."
 
 #: support/index.php:23
-#, c-format, fuzzy
+#, c-format
 msgid ""
 "Wish list items on the <a href=\"%s\">issues list</a> will also be "
 "considered, but we make absolutely no promises."
 msgstr ""
-"Les éléments de la liste des vœux sur la <a href=\"%s\">liste des demandes "
-"de fonctionnalité</a> seront également pris en considération, mais nous ne "
-"faisons absolument aucune promesse."
+"Les éléments de la liste des vœux sur la <a href=\"%s\">liste des "
+"tickets</a> seront également pris en considération, mais nous ne faisons "
+"absolument aucune promesse."
 
 #: translations/translations.inc:76
 #, c-format
@@ -807,11 +807,11 @@ msgid "WinMerge Portable"
 msgstr "WinMerge Portable"
 
 #: support/index.php:20
-#, c-format, fuzzy
+#, c-format
 msgid "If you find a bug, please submit it as a <a href=\"%s\">issue</a>."
 msgstr ""
 "Si vous trouvez un bogue, veuillez le soumettre dans un <a "
-"href=\"%s\">rapport de bogue</a>."
+"href=\"%s\">ticket</a>."
 
 #: index.php:6
 msgid ""
@@ -847,168 +847,174 @@ msgstr "Voir toutes les versions de fichier&hellip;"
 
 #: downloads/index.php:23
 msgid "Size"
-msgstr ""
+msgstr "Taille"
 
 #: downloads/index.php:25
 msgid "Format"
-msgstr ""
+msgstr "Format"
 
 #: downloads/index.php:30 downloads/index.php:37 downloads/index.php:44
 #: downloads/index.php:51 downloads/index.php:58 downloads/index.php:65
 #: downloads/index.php:72 downloads/index.php:79
 #, c-format
 msgid "%s MB"
-msgstr ""
+msgstr "%s Mo"
 
 #: downloads/index.php:32 downloads/index.php:39 downloads/index.php:46
 #: downloads/index.php:53
 msgid "EXE"
-msgstr ""
+msgstr "EXE"
 
 #: downloads/index.php:60 downloads/index.php:67 downloads/index.php:74
 msgid "ZIP"
-msgstr ""
+msgstr "ZIP"
 
 #: downloads/index.php:81
 msgid "7z"
-msgstr ""
+msgstr "7z"
 
 #: engine/engine.inc:23
 msgid "Catalan"
-msgstr ""
+msgstr "Catalan"
 
 #: engine/engine.inc:33
 msgid "Portuguese (Portugal)"
-msgstr ""
+msgstr "Portugais (Portugal)"
 
 #: engine/engine.inc:35
 msgid "Spanish"
-msgstr ""
+msgstr "Espagnol"
 
 #: engine/engine.inc:36
 msgid "Spanish (Venezuela)"
-msgstr ""
+msgstr "Espagnol (Venezuela)"
 
 #: engine/page.inc:130 engine/page.inc:170
 msgid "You will see the difference…"
-msgstr ""
+msgstr "Vous verrez la différence…"
 
 #: engine/page.inc:191 engine/page.inc:192
 msgid "Change Language"
-msgstr ""
+msgstr "Changer de langue"
 
 #: engine/page.inc:208 engine/page.inc:209
 msgid "Project Pages"
-msgstr ""
+msgstr "Pages du projet"
 
 #: translations/index.php:16
 msgid "WinMerge Status"
-msgstr ""
+msgstr "État de WinMerge"
 
 #: translations/index.php:17
 msgid "ShellExtension Status"
-msgstr ""
+msgstr "État de ShellExtension"
 
 #: translations/index.php:18 translations/index.php:45
 msgid "InnoSetup Files"
-msgstr ""
+msgstr "Fichiers InnoSetup"
 
 #: translations/index.php:19 translations/index.php:48
 msgid "Readme Files"
-msgstr ""
+msgstr "Fichiers Readme"
 
 #: translations/index.php:39
 #, c-format
 msgid "WinMerge Status <em>from %s</em>"
-msgstr ""
+msgstr "État de WinMerge <em>du %s</em>"
 
 #: translations/index.php:42
 #, c-format
 msgid "ShellExtension Status <em>from %s</em>"
-msgstr ""
+msgstr "État de ShellExtension <em>du %s</em>"
 
 #: translations/status_website.php:17
 #, c-format
 msgid "Website Status <em>from %s</em>"
-msgstr ""
+msgstr "État du site web <em>du %s</em>"
 
 #: downloads/index.php:86
 msgid "SHA-256 Checksums"
-msgstr ""
+msgstr "Sommes de contrôle SHA-256"
 
 #: downloads/index.php:116
 msgid "WinMerge 2.14.0 <em>for Windows 2000</em>"
-msgstr ""
+msgstr "WinMerge 2.14.0 <em>pour Windows 2000</em>"
 
 #: downloads/index.php:117
 msgid ""
 "WinMerge version 2.14.0 was the last version to ship with Microsoft Visual "
 "C++ 2008 runtimes that support Windows 2000."
 msgstr ""
+"WinMerge 2.14.0 est la dernière version fournie avec les bibliothèques "
+"d'exécution Microsoft Visual C++ 2008 compatibles avec Windows 2000."
 
 #: downloads/index.php:119 downloads/index.php:124
 #, c-format
 msgid "Get version %s"
-msgstr ""
+msgstr "Obtenir la version %s"
 
 #: downloads/index.php:126
 msgid "Unofficial Versions"
-msgstr ""
+msgstr "Versions non officielles"
 
 #: engine/page.inc:346
 msgid "WinMerge Source Code"
-msgstr ""
+msgstr "Code source de WinMerge"
 
 #: index.php:25
 msgid "Supports Microsoft Windows XP SP3 or newer"
-msgstr ""
+msgstr "Compatible avec Microsoft Windows XP SP3 ou plus récent"
 
 #: index.php:32 screenshots/index.php:15 screenshots/index.php:16
 msgid "3-way File Comparison"
-msgstr ""
+msgstr "Comparaison de fichiers à 3 voies"
 
 #: index.php:32 index.php:48 index.php:54
 msgid "New!"
-msgstr ""
+msgstr "Nouveau !"
 
 #: index.php:46
 msgid "3-way Folder Comparison"
-msgstr ""
+msgstr "Comparaison de dossiers à 3 voies"
 
 #: index.php:48
 msgid "Image Compare"
-msgstr ""
+msgstr "Comparaison d'images"
 
 #: index.php:50
 msgid "Support many types of images"
-msgstr ""
+msgstr "Prend en charge de nombreux types d'images"
 
 #: index.php:51
 msgid "Can highlight the differences with blocks"
-msgstr ""
+msgstr "Peut surligner les différences par blocs"
 
 #: index.php:52
 msgid "Overlaying of the pictures is possible"
-msgstr ""
+msgstr "La superposition des images est possible"
 
 #: screenshots/index.php:17
 msgid ""
 "The 3-way file compare even allows comparing and editing three files at the "
 "same time."
 msgstr ""
+"La comparaison de fichiers à 3 voies permet même de comparer et de modifier "
+"trois fichiers en même temps."
 
 #: screenshots/index.php:27 screenshots/index.php:28
 msgid "Image Comparison"
-msgstr ""
+msgstr "Comparaison d'images"
 
 #: screenshots/index.php:29
 msgid ""
 "WinMerge can compare images and highlight the differences in several ways."
 msgstr ""
+"WinMerge peut comparer des images et surligner les différences de plusieurs "
+"façons."
 
 #: screenshots/index.php:35 screenshots/index.php:36
 msgid "Binary Comparison"
-msgstr ""
+msgstr "Comparaison binaire"
 
 #: screenshots/index.php:37
 msgid ""
@@ -1016,32 +1022,37 @@ msgid ""
 "launch a file compare operation on binary files, WinMerge opens each file in"
 " the binary file editor."
 msgstr ""
+"WinMerge peut détecter si les fichiers sont au format texte ou binaire. "
+"Lorsque vous lancez une comparaison de fichiers binaires, WinMerge ouvre "
+"chaque fichier dans l'éditeur de fichiers binaires."
 
 #: source-code/index.php:34
 msgid "Clone or download"
-msgstr ""
+msgstr "Cloner ou télécharger"
 
 #: translations/index.php:20
 msgid "Website Status"
-msgstr ""
+msgstr "État du site web"
 
 #: docs/index.php:7
 msgid ""
 "WinMerge, documentation, manual, release notes, known issues, change log, "
 "Development Wiki"
 msgstr ""
+"WinMerge, documentation, manuel, notes de version, problèmes connus, journal "
+"des modifications, wiki de développement"
 
 #: downloads/index.php:129
 msgid "Continuous Integration Builds"
-msgstr ""
+msgstr "Versions d'intégration continue"
 
 #: source-code/index.php:9
 msgid "WinMerge, free, clone, download, source code, GPL, GitHub, Git"
-msgstr ""
+msgstr "WinMerge, libre, cloner, télécharger, code source, GPL, GitHub, Git"
 
 #: source-code/index.php:10 source-code/index.php:57
 msgid "Recent Commits"
-msgstr ""
+msgstr "Commits récents"
 
 #: source-code/index.php:35
 #, c-format
@@ -1049,10 +1060,12 @@ msgid ""
 "The source code is hosted on <a href=\"%1$s\">GitHub</a> in a <a "
 "href=\"%2$s\">Git</a> repository:"
 msgstr ""
+"Le code source est hébergé sur <a href=\"%1$s\">GitHub</a> dans un dépôt <a "
+"href=\"%2$s\">Git</a> :"
 
 #: source-code/index.php:69
 msgid "View all commits&hellip;"
-msgstr ""
+msgstr "Voir tous les commits&hellip;"
 
 #: translations/status_website.php:9
 #, c-format
@@ -1060,137 +1073,152 @@ msgid ""
 "We moved the sources from the website to a own <a href=\"%1$s\">GitHub "
 "repository</a>."
 msgstr ""
+"Nous avons déplacé le code source du site web vers son propre <a "
+"href=\"%1$s\">dépôt GitHub</a>."
 
 #: translations/translations.inc:315
 msgid "Maintainer"
-msgstr ""
+msgstr "Mainteneur"
 
 #: docs/index.php:13
 msgid "It is currently available in the following languages:"
-msgstr ""
+msgstr "Il est actuellement disponible dans les langues suivantes :"
 
 #: source-code/index.php:44
 msgid "Branch"
-msgstr ""
+msgstr "Branche"
 
 #: downloads/index.php:38
 msgid "Per-user installer"
-msgstr ""
+msgstr "Installeur par utilisateur"
 
 #: downloads/index.php:110
 msgid "32-bit installer: Microsoft Windows XP SP3 or newer"
-msgstr ""
+msgstr "Installeur 32 bits : Microsoft Windows XP SP3 ou plus récent"
 
 #: downloads/index.php:111
 msgid "64-bit installer: Microsoft Windows 7 or newer"
-msgstr ""
+msgstr "Installeur 64 bits : Microsoft Windows 7 ou plus récent"
 
 #: downloads/index.php:112
 msgid "Admin rights for the installer (except for Per-user installer)"
 msgstr ""
+"Droits d'administrateur pour l'installeur (sauf pour l'installeur par "
+"utilisateur)"
 
 #: index.php:54
 msgid "Table Compare"
-msgstr ""
+msgstr "Comparaison de tableaux"
 
 #: index.php:56
 msgid "Shows CSV/TSV file contents in table format"
-msgstr ""
+msgstr "Affiche le contenu des fichiers CSV/TSV sous forme de tableau"
 
 #: index.php:57
 msgid "Text can be wrapped for each column"
-msgstr ""
+msgstr "Le texte peut être renvoyé à la ligne dans chaque colonne"
 
 #: screenshots/index.php:31 screenshots/index.php:32
 msgid "Table Comparison"
-msgstr ""
+msgstr "Comparaison de tableaux"
 
 #: screenshots/index.php:33
 msgid "Table compare shows the contents of CSV/TSV files in table format."
 msgstr ""
+"La comparaison de tableaux affiche le contenu des fichiers CSV/TSV sous "
+"forme de tableau."
 
 #: source-code/index.php:38
 msgid "You can also download the current branches as ZIP file:"
 msgstr ""
+"Vous pouvez également télécharger les branches actuelles dans un fichier ZIP "
+":"
 
 #: engine/engine.inc:37
 msgid "Slovenian"
-msgstr ""
+msgstr "Slovène"
 
 #: support/index.php:5
 msgid "The Open Discussion forum is the fastest way to get help."
 msgstr ""
+"Le forum Open Discussion est le moyen le plus rapide d'obtenir de l'aide."
 
 #: support/index.php:6
 msgid ""
 "WinMerge, support, discussion forums, tracker, donate, bugs, support "
 "requests, patches, feature requests, todo, open source"
 msgstr ""
+"WinMerge, assistance, forums de discussion, suivi, don, bogues, demandes "
+"d'assistance, correctifs, demandes de fonctionnalités, à faire, open source"
 
 #: support/index.php:10
 msgid "The <b>Discussion forums</b> are the fastest way to get help:"
 msgstr ""
+"Les <b>forums de discussion</b> sont le moyen le plus rapide d'obtenir de "
+"l'aide :"
 
 #: support/index.php:13
 msgid "WinMerge discussions"
-msgstr ""
+msgstr "Discussions sur WinMerge"
 
 #: support/index.php:14
 msgid "Image Compare discussions"
-msgstr ""
+msgstr "Discussions sur la comparaison d'images"
 
 #: support/index.php:15
 msgid "Website discussions"
-msgstr ""
+msgstr "Discussions sur le site web"
 
 #: support/index.php:17
 msgid "Please be patient, it may take some time for somebody to answer."
 msgstr ""
+"Merci d'être patient, il peut s'écouler un certain temps avant que quelqu'un "
+"ne réponde."
 
 #: support/index.php:19
 msgid "Issues"
-msgstr ""
+msgstr "Tickets"
 
 #: engine/engine.inc:24
 msgid "Corsican"
-msgstr ""
+msgstr "Corse"
 
 #: engine/engine.inc:30
 msgid "Korean"
-msgstr ""
+msgstr "Coréen"
 
 #: engine/engine.inc:41
 msgid "Simplified Chinese"
-msgstr ""
+msgstr "Chinois simplifié"
 
 #: engine/engine.inc:42
 msgid "Traditional Chinese"
-msgstr ""
+msgstr "Chinois traditionnel"
 
 #: downloads/index.php:22
 msgid "Architecture"
-msgstr ""
+msgstr "Architecture"
 
 #: engine/page.inc:48 engine/page.inc:52
 msgid "x86 (32-bit)"
-msgstr ""
+msgstr "x86 (32 bits)"
 
 #: engine/page.inc:49 engine/page.inc:50 engine/page.inc:53
 msgid "x64 (64-bit)"
-msgstr ""
+msgstr "x64 (64 bits)"
 
 #: engine/page.inc:51 engine/page.inc:54
 msgid "ARM64 (64-bit)"
-msgstr ""
+msgstr "ARM64 (64 bits)"
 
 #: docs/index.php:18
 msgid "Hebrew"
-msgstr ""
+msgstr "Hébreu"
 
 #: engine/engine.inc:39
 msgid "Tamil"
-msgstr ""
+msgstr "Tamoul"
 
 #: docs/index.php:19
 msgid "Italian"
-msgstr ""
+msgstr "Italien"
